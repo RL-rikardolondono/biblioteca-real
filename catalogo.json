@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-03",
   "libros": [
     {
       "slug": "rimas-y-leyendas",
@@ -80,6 +80,16 @@
       "epoca": "Siglo XIX",
       "paginas": 215,
       "descripcion": "La historia completa del muñeco de madera que quería ser niño, en traducción nueva del italiano: Geppetto, el Grillo Parlante, el Hada de los cabellos azules, la Zorra y el Gato, el País de los Juguetes y el Tiburón. Treinta y seis capítulos de aventuras, travesuras y aprendizaje."
+    },
+    {
+      "slug": "alicia",
+      "numero": 4,
+      "titulo": "Alicia en el país de las maravillas",
+      "autor": "Lewis Carroll",
+      "categoria": "Infantil y juvenil",
+      "epoca": "Siglo XIX",
+      "paginas": 131,
+      "descripcion": "La niña que siguió al Conejo Blanco por la madriguera, en traducción nueva y completa del inglés: el charco de lágrimas, la Oruga, el Gato de Cheshire, la merienda de locos, el cróquet de la Reina de Corazones y el juicio de las tartas. Doce capítulos de disparate, juegos de palabras y poemas recreados en español."
     }
   ],
   "sitio": {
@@ -396,11 +406,6 @@
     }
   ],
   "proximos": [
-    {
-      "titulo": "Alicia en el país de las maravillas",
-      "autor": "Lewis Carroll",
-      "categoria": "Infantil y juvenil"
-    },
     {
       "titulo": "La isla del tesoro",
       "autor": "Robert Louis Stevenson",
