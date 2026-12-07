@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-07",
   "libros": [
     {
       "slug": "rimas-y-leyendas",
@@ -90,6 +90,16 @@
       "epoca": "Siglo XIX",
       "paginas": 131,
       "descripcion": "La niña que siguió al Conejo Blanco por la madriguera, en traducción nueva y completa del inglés: el charco de lágrimas, la Oruga, el Gato de Cheshire, la merienda de locos, el cróquet de la Reina de Corazones y el juicio de las tartas. Doce capítulos de disparate, juegos de palabras y poemas recreados en español."
+    },
+    {
+      "slug": "isla-del-tesoro",
+      "numero": 5,
+      "titulo": "La isla del tesoro",
+      "autor": "Robert Louis Stevenson",
+      "categoria": "Infantil y juvenil",
+      "epoca": "Siglo XIX",
+      "paginas": 299,
+      "descripcion": "La novela de piratas por excelencia, en traducción nueva y completa del inglés: Jim Hawkins, la posada del Almirante Benbow, el mapa del capitán Flint, la Hispaniola y John Silver el Largo con su loro. Treinta y cuatro capítulos de aventura, traición y lealtad, con notas sobre los piratas reales del Caribe."
     }
   ],
   "sitio": {
@@ -406,11 +416,6 @@
     }
   ],
   "proximos": [
-    {
-      "titulo": "La isla del tesoro",
-      "autor": "Robert Louis Stevenson",
-      "categoria": "Novela"
-    },
     {
       "titulo": "Veinte mil leguas de viaje submarino",
       "autor": "Julio Verne",
