@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-10",
  "libros": [
   {
    "slug": "rimas-y-leyendas",
@@ -100,6 +100,16 @@
    "epoca": "Siglo XIX",
    "paginas": 299,
    "descripcion": "La novela de piratas por excelencia, en traducción nueva y completa del inglés: Jim Hawkins, la posada del Almirante Benbow, el mapa del capitán Flint, la Hispaniola y John Silver el Largo con su loro. Treinta y cuatro capítulos de aventura, traición y lealtad, con notas sobre los piratas reales del Caribe."
+  },
+  {
+   "slug": "veinte-mil-leguas",
+   "numero": 6,
+   "titulo": "Veinte mil leguas de viaje submarino",
+   "autor": "Jules Verne",
+   "categoria": "Infantil y juvenil",
+   "epoca": "Siglo XIX",
+   "paginas": 579,
+   "descripcion": "La gran aventura bajo los mares, en traducción nueva y completa del francés original: el profesor Aronnax, su fiel Conseil y el arponero Ned Land, prisioneros del capitán Nemo a bordo del Nautilus. Cuarenta y siete capítulos de ciencia y misterio, del Pacífico al Polo Sur, con 60 notas, guía de lectura y cronología."
   }
  ],
  "sitio": {
@@ -416,11 +426,6 @@
   }
  ],
  "proximos": [
-  {
-   "titulo": "Veinte mil leguas de viaje submarino",
-   "autor": "Julio Verne",
-   "categoria": "Novela"
-  },
   {
    "titulo": "Notas sobre enfermería",
    "autor": "Florence Nightingale",
