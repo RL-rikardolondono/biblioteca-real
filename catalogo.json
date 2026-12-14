@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-14",
  "libros": [
   {
    "slug": "rimas-y-leyendas",
@@ -110,6 +110,16 @@
    "epoca": "Siglo XIX",
    "paginas": 579,
    "descripcion": "La gran aventura bajo los mares, en traducción nueva y completa del francés original: el profesor Aronnax, su fiel Conseil y el arponero Ned Land, prisioneros del capitán Nemo a bordo del Nautilus. Cuarenta y siete capítulos de ciencia y misterio, del Pacífico al Polo Sur, con 60 notas, guía de lectura y cronología."
+  },
+  {
+   "slug": "notas-sobre-enfermeria",
+   "numero": 11,
+   "titulo": "Notas sobre enfermería",
+   "autor": "Florence Nightingale",
+   "categoria": "Ciencia y salud",
+   "epoca": "Siglo XIX",
+   "paginas": 191,
+   "descripcion": "El libro fundador de la enfermería moderna, en traducción nueva y completa del inglés: aire puro, luz, silencio, limpieza, alimentación y, sobre todo, el arte de observar al enfermo, contados por la dama de la lámpara con ironía y sentido práctico. Con las notas de la autora, 51 notas de esta edición, guía de lectura y cronología."
   }
  ],
  "sitio": {
@@ -426,11 +436,6 @@
   }
  ],
  "proximos": [
-  {
-   "titulo": "Notas sobre enfermería",
-   "autor": "Florence Nightingale",
-   "categoria": "Ciencia y salud"
-  },
   {
    "titulo": "El origen de las especies",
    "autor": "Charles Darwin",
