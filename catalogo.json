@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "libros": [
   {
    "slug": "rimas-y-leyendas",
@@ -130,6 +130,16 @@
    "epoca": "Siglo XX",
    "paginas": 145,
    "descripcion": "El libro que fundó la ingeniería industrial y la gestión moderna, en traducción nueva y completa del inglés: el estudio de tiempos, la tarea, la selección y formación del trabajador y la cooperación entre dirección y obreros, contados por Taylor con sus casos célebres del arrabio, la pala y el taller. Con las notas del autor, 50 notas de esta edición que también recogen sus críticas, guía de lectura y cronología."
+  },
+  {
+   "slug": "origen-de-las-especies",
+   "numero": 13,
+   "titulo": "El origen de las especies",
+   "autor": "Charles Darwin",
+   "categoria": "Ciencia y salud",
+   "epoca": "Siglo XIX",
+   "paginas": 137,
+   "descripcion": "La obra que fundó la biología moderna, en edición abreviada y traducción nueva de la primera edición de 1859: la selección hecha por los criadores, la lucha por la existencia, la selección natural y el árbol de la vida, el problema del ojo y la recapitulación final, con resúmenes de los capítulos omitidos. Con 59 notas que señalan lo que la ciencia posterior confirmó o corrigió, guía de lectura y cronología."
   }
  ],
  "sitio": {
@@ -446,11 +456,6 @@
   }
  ],
  "proximos": [
-  {
-   "titulo": "El origen de las especies",
-   "autor": "Charles Darwin",
-   "categoria": "Ciencia y salud"
-  },
   {
    "titulo": "Autobiografía",
    "autor": "Benjamin Franklin",
